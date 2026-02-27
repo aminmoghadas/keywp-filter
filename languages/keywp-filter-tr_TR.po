@@ -1,0 +1,719 @@
+msgid ""
+msgstr "Project-Id-Version: KeyWP Filter 1.0.0\\nReport-Msgid-Bugs-To: \\nPOT-Creation-Date: 2026-02-27 18:00+0000\\nPO-Revision-Date: 2026-02-27 18:00+0000\\nLast-Translator: KeyWP\\nLanguage-Team: KeyWP\\nLanguage: tr_TR\\nMIME-Version: 1.0\\nContent-Type: text/plain; charset=UTF-8\\nContent-Transfer-Encoding: 8bit\\nX-Generator: KeyWP Auto i18n\\nX-Domain: keywp-filter\\nPlural-Forms: nplurals=2; plural=(n > 1);\\n"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:590
+msgid "%d stars & up"
+msgstr "%d yıldız ve üzeri"
+
+#: src/Admin/AdminManager.php:99
+msgid "%d terms selected"
+msgstr "%d terim seçildi"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:131
+msgid "1 star & up"
+msgstr "1 yıldız ve üzeri"
+
+#: src/Admin/AdminManager.php:98
+msgid "1 term selected"
+msgstr "1 dönem seçildi"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:130
+msgid "2 stars & up"
+msgstr "2 yıldız ve üzeri"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:129
+msgid "3 stars & up"
+msgstr "3 yıldız ve üzeri"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:128
+msgid "4 stars & up"
+msgstr "4 yıldız ve üzeri"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:127
+msgid "5 stars"
+msgstr "5 yıldız"
+
+#: src/Admin/AdminManager.php:293
+msgid "Accent Color"
+msgstr "Vurgu Rengi"
+
+#: src/Admin/AdminManager.php:525 src/Admin/AdminManager.php:629 src/Admin/AdminManager.php:703
+msgid "Access denied."
+msgstr "Erişim reddedildi."
+
+#: src/Integrations/Shortcode/FilterShortcode.php:639
+msgid "Active filters:"
+msgstr "Aktif filtreler:"
+
+#: src/Admin/AdminManager.php:315
+msgid "Active Filters Position"
+msgstr "Aktif Filtrelerin Konumu"
+
+#: src/Admin/AdminManager.php:247
+msgid "Add Filter +"
+msgstr "Filtre Ekle +"
+
+#: src/Admin/AdminManager.php:256 src/Integrations/Shortcode/FilterShortcode.php:338
+msgid "All"
+msgstr "Hepsi"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:126
+msgid "All ratings"
+msgstr "Tüm derecelendirmeler"
+
+#: src/Admin/AdminManager.php:309
+msgid "Apply Button Text"
+msgstr "Düğme Metni Uygula"
+
+#: src/Admin/AdminManager.php:145 src/Admin/AdminManager.php:309 src/Admin/AdminManager.php:652 src/Infrastructure/MigrationManager.php:46 src/Integrations/Shortcode/FilterShortcode.php:56
+msgid "Apply Filters"
+msgstr "Filtreleri Uygula"
+
+#: src/Admin/AdminManager.php:308
+msgid "Apply filters immediately when user changes a filter."
+msgstr "Kullanıcı bir filtreyi değiştirdiğinde filtreleri hemen uygulayın."
+
+#: src/Admin/AdminManager.php:295
+msgid "Border Color"
+msgstr "Kenar Rengi"
+
+#: src/Admin/AdminManager.php:307
+msgid "Border Width"
+msgstr "Kenarlık Genişliği"
+
+#: src/Admin/AdminManager.php:315
+msgid "Bottom of form"
+msgstr "Formun alt kısmı"
+
+#: src/Admin/AdminManager.php:328
+msgid "Build your filters in the Filters tab and save."
+msgstr "Filtrelerinizi Filtreler sekmesinde oluşturun ve kaydedin."
+
+#: src/Admin/AdminManager.php:294
+msgid "Button Text Color"
+msgstr "Düğme Metni Rengi"
+
+#: src/Infrastructure/FilterSetStore.php:105 src/Infrastructure/MigrationManager.php:122
+msgid "Categories"
+msgstr "Kategoriler"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:513
+msgid "Circle"
+msgstr "Daire"
+
+#: src/Admin/AdminManager.php:316
+msgid "Cleanup On Uninstall"
+msgstr "Kaldırma Sırasında Temizleme"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:663
+msgid "Clear"
+msgstr "Temizle"
+
+#: src/Admin/AdminManager.php:102 src/Integrations/Shortcode/FilterShortcode.php:669
+msgid "Clear all"
+msgstr "Hepsini temizle"
+
+#: src/Admin/AdminManager.php:234
+msgid "Collapse All"
+msgstr "Tümünü Daralt"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:506
+msgid "Collapsed by default"
+msgstr "Varsayılan olarak daraltılmıştır"
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:34
+msgid "Content"
+msgstr "İçerik"
+
+#: src/Admin/AdminManager.php:254
+msgid "Context Type"
+msgstr "Bağlam Türü"
+
+#: src/Admin/AdminManager.php:265
+msgid "Context Value (slug)"
+msgstr "Bağlam Değeri (bilgi)"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Count High-Low"
+msgstr "Yüksek-Düşük Sayısı"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Count Low-High"
+msgstr "Düşük-Yüksek Sayısı"
+
+#: src/Admin/AdminManager.php:53 src/Admin/AdminManager.php:54
+msgid "Debug"
+msgstr "Hata Ayıklama"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Default"
+msgstr "Varsayılan"
+
+#: src/Admin/AdminManager.php:613 src/Infrastructure/FilterSetStore.php:202 src/Infrastructure/FilterSetStore.php:265 src/Infrastructure/FilterSetStore.php:91 src/Infrastructure/MigrationManager.php:149
+msgid "Default Filter Set"
+msgstr "Varsayılan Filtre Ayarı"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:144
+msgid "Default sorting"
+msgstr "Varsayılan sıralama"
+
+#: src/Admin/AdminManager.php:222
+msgid "Delete"
+msgstr "Sil"
+
+#: src/Admin/AdminManager.php:316
+msgid "Delete all plugin data when plugin is uninstalled."
+msgstr "Eklenti kaldırıldığında tüm eklenti verilerini silin."
+
+#: src/Admin/AdminManager.php:310
+msgid "Display reset action under the filters."
+msgstr "Filtrelerin altında sıfırlama eylemini görüntüleyin."
+
+#: src/Admin/AdminManager.php:314
+msgid "Display selected filters as removable chips."
+msgstr "Seçilen filtreleri çıkarılabilir çipler olarak görüntüleyin."
+
+#: assets/js/block.js:9
+msgid "Displays the KeyWP WooCommerce product filter form."
+msgstr "KeyWP WooCommerce ürün filtre formunu görüntüler."
+
+#: src/Admin/AdminManager.php:748
+msgid "Download Diagnostic Export"
+msgstr "Teşhis Dışa Aktarmayı İndirin"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:357 src/Admin/AdminManager.php:378 src/Admin/AdminManager.php:397 src/Admin/AdminManager.php:415 src/Admin/AdminManager.php:434 src/Admin/AdminManager.php:488
+msgid "Drag to reorder"
+msgstr "Yeniden sıralamak için sürükleyin"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "Dropdown"
+msgstr "Açılır menü"
+
+#: src/Admin/AdminManager.php:222 src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:358 src/Admin/AdminManager.php:379 src/Admin/AdminManager.php:398 src/Admin/AdminManager.php:416 src/Admin/AdminManager.php:435 src/Admin/AdminManager.php:489
+msgid "Duplicate"
+msgstr "Kopya"
+
+#: src/Admin/AdminManager.php:312
+msgid "Enable AJAX Filtering"
+msgstr "AJAX Filtrelemeyi Etkinleştir"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:505
+msgid "Enable collapse/expand"
+msgstr "Daraltmayı/genişletmeyi etkinleştir"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:504
+msgid "Enable hierarchy display"
+msgstr "Hiyerarşi görünümünü etkinleştir"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:507
+msgid "Enable more/less button"
+msgstr "Daha fazla/daha az düğmesini etkinleştir"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:509
+msgid "Enable search in terms"
+msgstr "Terimlerde aramayı etkinleştir"
+
+#: src/Admin/AdminManager.php:233
+msgid "Expand All"
+msgstr "Tümünü Genişlet"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:372 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:90 src/Infrastructure/FilterSetStore.php:365 src/Integrations/Shortcode/FilterShortcode.php:162 src/Integrations/Shortcode/FilterShortcode.php:535
+msgid "Featured"
+msgstr "Öne Çıkanlar"
+
+#: src/Admin/AdminManager.php:94
+msgid "Filter"
+msgstr "Filtre"
+
+#: src/Admin/AdminManager.php:44 src/Admin/AdminManager.php:45
+msgid "Filter Builder"
+msgstr "Filtre Oluşturucu"
+
+#: assets/js/block.js:30
+msgid "Filter form will be rendered on the frontend."
+msgstr "Filtre formu ön uçta oluşturulacak."
+
+#: src/Admin/AdminManager.php:308
+msgid "Filter On Click"
+msgstr "Tıklamada Filtrele"
+
+#: src/Admin/AdminManager.php:220
+msgid "Filter Preset"
+msgstr "Filtre Ön Ayarı"
+
+#: src/Admin/AdminManager.php:211
+msgid "Filter Presets"
+msgstr "Filtre Ön Ayarları"
+
+#: src/Admin/AdminManager.php:312
+msgid "Filter products without page reload."
+msgstr "Sayfayı yeniden yüklemeden ürünleri filtreleyin."
+
+#: src/Admin/AdminManager.php:226 src/Admin/AdminManager.php:231
+msgid "Filters"
+msgstr "Filtreler"
+
+#: src/Admin/AdminManager.php:246
+msgid "Filter Type"
+msgstr "Filtre Tipi"
+
+#: src/Admin/AdminManager.php:303
+msgid "Font Size"
+msgstr "Yazı Tipi Boyutu"
+
+#: src/Admin/AdminManager.php:296
+msgid "Form Background Color"
+msgstr "Form Arka Plan Rengi"
+
+#: src/Admin/AdminManager.php:297
+msgid "Form Text Color"
+msgstr "Form Metin Rengi"
+
+#: src/Admin/AdminManager.php:227
+msgid "General"
+msgstr "Genel"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:518
+msgid "Hidden Terms"
+msgstr "Gizli Terimler"
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:41
+msgid "Hide"
+msgstr "Gizle"
+
+#: src/Admin/AdminManager.php:326
+msgid "How To Use"
+msgstr "Nasıl Kullanılır"
+
+#: src/Admin/AdminManager.php:292
+msgid "Inherit From Theme"
+msgstr "Temadan Devralın"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:508
+msgid "Initial visible terms"
+msgstr "İlk görünür terimler"
+
+#: src/Admin/AdminManager.php:298
+msgid "Input Background Color"
+msgstr "Giriş Arkaplan Rengi"
+
+#: src/Admin/AdminManager.php:299
+msgid "Input Text Color"
+msgstr "Giriş Metni Rengi"
+
+#: src/Admin/AdminManager.php:33 src/Admin/AdminManager.php:34
+msgid "KeyWP Filter"
+msgstr "KeyWP Filtresi"
+
+#: src/Admin/AdminManager.php:739
+msgid "KeyWP Filter Debug"
+msgstr "KeyWP Filtre Hata Ayıklama"
+
+#: keywp-filter.php:54
+msgid "KeyWP Filter requires WooCommerce to be installed and active."
+msgstr "KeyWP Filtresi, WooCommerce'in kurulu ve aktif olmasını gerektirir."
+
+#: src/Admin/AdminManager.php:333 src/Integrations/Widget/FilterWidget.php:14
+msgid "KeyWP Filter Widget"
+msgstr "KeyWP Filtre Widget'ı"
+
+#: assets/js/block.js:26 assets/js/block.js:8 src/Integrations/Elementor/FilterElementorWidget.php:18
+msgid "KeyWP Product Filter"
+msgstr "KeyWP Ürün Filtresi"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:365 src/Admin/AdminManager.php:385 src/Admin/AdminManager.php:404 src/Admin/AdminManager.php:422 src/Admin/AdminManager.php:441 src/Admin/AdminManager.php:496
+msgid "Label"
+msgstr "Etiket"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:145 src/Integrations/Shortcode/FilterShortcode.php:952
+msgid "Latest"
+msgstr "En Son"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "List"
+msgstr "Listesi"
+
+#: src/Admin/AdminManager.php:334
+msgid "Lite and Pro share the same UI language. Pro adds advanced capabilities on top of this builder."
+msgstr "Lite ve Pro aynı kullanıcı arayüzü dilini paylaşır. Pro, bu oluşturucunun üstüne gelişmiş yetenekler ekler."
+
+#: src/Integrations/Shortcode/FilterShortcode.php:208
+msgid "Max"
+msgstr "Maks"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:204
+msgid "Min"
+msgstr "Min"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:366
+msgid "Min/Max Inputs"
+msgstr "Min/Maks Girişler"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:443 src/Admin/AdminManager.php:96
+msgid "Minimum Characters"
+msgstr "Minimum Karakterler"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "Multi Dropdown"
+msgstr "Çoklu Açılır Menü"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:150 src/Integrations/Shortcode/FilterShortcode.php:962
+msgid "Name: A to Z"
+msgstr "İsim: A'dan Z'ye"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:151 src/Integrations/Shortcode/FilterShortcode.php:964
+msgid "Name: Z to A"
+msgstr "Ad: Z'den A'ya"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Name A-Z"
+msgstr "Ad A'dan Z'ye"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Name Z-A"
+msgstr "İsim Z-A"
+
+#: src/Admin/AdminManager.php:222
+msgid "New"
+msgstr "Yeni"
+
+#: src/Frontend/FrontendManager.php:263
+msgid "No products found."
+msgstr "Ürün bulunamadı."
+
+#: src/Admin/AdminManager.php:97
+msgid "No terms selected"
+msgstr "Hiçbir terim seçilmedi"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:372 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:89 src/Infrastructure/FilterSetStore.php:362 src/Integrations/Shortcode/FilterShortcode.php:162 src/Integrations/Shortcode/FilterShortcode.php:535
+msgid "Only In Stock"
+msgstr "Yalnızca Stokta Var"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:372 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:88 src/Infrastructure/FilterSetStore.php:359 src/Integrations/Shortcode/FilterShortcode.php:162 src/Integrations/Shortcode/FilterShortcode.php:535
+msgid "Only On Sale"
+msgstr "Sadece İndirimde"
+
+#: src/Admin/AdminManager.php:330
+msgid "Or add the KeyWP Filter Widget from Appearance > Widgets."
+msgstr "Veya Görünüm > Widget'lar bölümünden KeyWP Filtre Widget'ını ekleyin."
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:514
+msgid "Outline"
+msgstr "Anahat"
+
+#: src/Admin/AdminManager.php:329
+msgid "Place shortcode [keywp_filter] in the shop sidebar/content."
+msgstr "Mağaza kenar çubuğuna/içeriğine kısa kod [keywp_filter] yerleştirin."
+
+#: keywp-filter.php:55
+msgid "Plugin dependency missing"
+msgstr "Eklenti bağımlılığı eksik"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:148 src/Integrations/Shortcode/FilterShortcode.php:958
+msgid "Popularity"
+msgstr "Popülerlik"
+
+#: src/Admin/AdminManager.php:246 src/Integrations/Shortcode/FilterShortcode.php:204 src/Integrations/Shortcode/FilterShortcode.php:208 src/Integrations/Shortcode/FilterShortcode.php:460 src/Integrations/Shortcode/FilterShortcode.php:468
+msgid "Price"
+msgstr "Fiyat"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:147 src/Integrations/Shortcode/FilterShortcode.php:956
+msgid "Price: high to low"
+msgstr "Fiyat: yüksekten düşüğe"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:146 src/Integrations/Shortcode/FilterShortcode.php:954
+msgid "Price: low to high"
+msgstr "Fiyat: düşükten yükseğe"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:348 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:87 src/Infrastructure/FilterSetStore.php:356 src/Infrastructure/FilterSetStore.php:99 src/Infrastructure/MigrationManager.php:113 src/Integrations/Shortcode/FilterShortcode.php:183
+msgid "Price Range"
+msgstr "Fiyat Aralığı"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:366
+msgid "Price UI Type"
+msgstr "Fiyat Kullanıcı Arayüzü Türü"
+
+#: src/Admin/AdminManager.php:258
+msgid "Product Category"
+msgstr "Ürün Kategorisi"
+
+#: src/Admin/AdminManager.php:202 src/Integrations/Elementor/FilterElementorWidget.php:48 src/Integrations/Elementor/FilterElementorWidget.php:49 src/Integrations/Elementor/FilterElementorWidget.php:62 src/Integrations/Shortcode/FilterShortcode.php:78
+msgid "Product Filters"
+msgstr "Ürün Filtreleri"
+
+#: src/Frontend/FrontendManager.php:491
+msgid "Product Pagination"
+msgstr "Ürün Sayfalandırması"
+
+#: src/Admin/AdminManager.php:259
+msgid "Product Tag"
+msgstr "Ürün Etiketi"
+
+#: src/Admin/AdminManager.php:203
+msgid "Professional WooCommerce filtering for Lite edition."
+msgstr "Lite sürümü için profesyonel WooCommerce filtreleme."
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "Radio"
+msgstr "Radyo"
+
+#: src/Admin/AdminManager.php:304
+msgid "Radius"
+msgstr "Yarıçap"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:366
+msgid "Range Slider"
+msgstr "Aralık Kaydırıcısı"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:391 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:93 src/Infrastructure/FilterSetStore.php:371 src/Integrations/Shortcode/FilterShortcode.php:114 src/Integrations/Shortcode/FilterShortcode.php:149 src/Integrations/Shortcode/FilterShortcode.php:581 src/Integrations/Shortcode/FilterShortcode.php:960
+msgid "Rating"
+msgstr "Derecelendirme"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:359 src/Admin/AdminManager.php:380 src/Admin/AdminManager.php:399 src/Admin/AdminManager.php:417 src/Admin/AdminManager.php:436 src/Admin/AdminManager.php:490
+msgid "Remove"
+msgstr "Kaldır"
+
+#: src/Admin/AdminManager.php:147 src/Admin/AdminManager.php:311 src/Admin/AdminManager.php:654 src/Infrastructure/MigrationManager.php:48 src/Integrations/Shortcode/FilterShortcode.php:58
+msgid "Reset"
+msgstr "Sıfırla"
+
+#: src/Admin/AdminManager.php:300
+msgid "Reset Button Background"
+msgstr "Sıfırlama Düğmesi Arka Planı"
+
+#: src/Admin/AdminManager.php:302
+msgid "Reset Button Border Color"
+msgstr "Sıfırlama Düğmesi Çerçeve Rengi"
+
+#: src/Admin/AdminManager.php:311
+msgid "Reset Button Text"
+msgstr "Sıfırlama Düğmesi Metni"
+
+#: src/Admin/AdminManager.php:301
+msgid "Reset Button Text Color"
+msgstr "Sıfırlama Düğmesi Metin Rengi"
+
+#: src/Admin/AdminManager.php:320
+msgid "Reset To Default Preset"
+msgstr "Varsayılan Ön Ayara Sıfırla"
+
+#: src/Frontend/FrontendManager.php:68
+msgid "Results:"
+msgstr "Sonuçlar:"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:80
+msgid "Results: %d"
+msgstr "Sonuçlar: %d"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:513
+msgid "Rounded"
+msgstr "Yuvarlak"
+
+#: src/Admin/AdminManager.php:306
+msgid "Row Spacing"
+msgstr "Satır Aralığı"
+
+#: src/Admin/AdminManager.php:206 src/Admin/AdminManager.php:282
+msgid "Save"
+msgstr "Kaydet"
+
+#: src/Admin/AdminManager.php:319
+msgid "Save Settings"
+msgstr "Ayarları Kaydet"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:260 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:427 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:92 src/Infrastructure/FilterSetStore.php:374 src/Integrations/Shortcode/FilterShortcode.php:102 src/Integrations/Shortcode/FilterShortcode.php:604
+msgid "Search"
+msgstr "Ara"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:442
+msgid "Search In"
+msgstr "Ara"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:104
+msgid "Search products..."
+msgstr "Ürünleri arayın..."
+
+#: src/Integrations/Shortcode/FilterShortcode.php:104
+msgid "Search SKU..."
+msgstr "SKU'yu ara..."
+
+#: src/Admin/AdminManager.php:100 src/Integrations/Shortcode/FilterShortcode.php:355
+msgid "Search terms..."
+msgstr "Arama terimleri..."
+
+#: src/Integrations/Shortcode/FilterShortcode.php:333
+msgid "Select %s"
+msgstr "%s'yi seçin"
+
+#: src/Admin/AdminManager.php:101
+msgid "Select all"
+msgstr "Tümünü seç"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:516
+msgid "Selected Swatch Color"
+msgstr "Seçilen Renk Örneği Rengi"
+
+#: src/Admin/AdminManager.php:253
+msgid "Set Name"
+msgstr "Ad Ayarla"
+
+#: src/Admin/AdminManager.php:212
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: src/Admin/AdminManager.php:257
+msgid "Shop"
+msgstr "Mağaza"
+
+#: src/Admin/AdminManager.php:332
+msgid "Shortcode:"
+msgstr "Kısa kod:"
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:40
+msgid "Show"
+msgstr "Göster"
+
+#: src/Admin/AdminManager.php:314
+msgid "Show Active Filters"
+msgstr "Aktif Filtreleri Göster"
+
+#: src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:405
+msgid "Show count next to options"
+msgstr "Seçeneklerin yanında sayıyı göster"
+
+#: src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:386
+msgid "Show count next to switch"
+msgstr "Anahtarın yanındaki sayıyı göster"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:510
+msgid "Show count next to terms"
+msgstr "Terimlerin yanında sayıyı göster"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:402
+msgid "Show less"
+msgstr "Daha azını göster"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:402
+msgid "Show more"
+msgstr "Daha fazlasını göster"
+
+#: src/Admin/AdminManager.php:310
+msgid "Show Reset Button"
+msgstr "Sıfırlama Düğmesini Göster"
+
+#: src/Admin/AdminManager.php:313
+msgid "Show Results Count"
+msgstr "Sonuç Sayısını Göster"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:517
+msgid "Show term text in swatches"
+msgstr "Terim metnini renk örneklerinde göster"
+
+#: src/Admin/AdminManager.php:313
+msgid "Show the results count in filter box."
+msgstr "Filtre kutusunda sonuç sayısını göster."
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:38
+msgid "Show Title"
+msgstr "Başlığı Göster"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:442
+msgid "SKU Only"
+msgstr "Yalnızca SKU"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:514
+msgid "Solid"
+msgstr "Katı"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:410 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:91 src/Infrastructure/FilterSetStore.php:368 src/Integrations/Shortcode/FilterShortcode.php:139 src/Integrations/Shortcode/FilterShortcode.php:559
+msgid "Sort By"
+msgstr "Sırala"
+
+#: src/Admin/AdminManager.php:305
+msgid "Spacing"
+msgstr "Aralık"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:513
+msgid "Square"
+msgstr "Kare"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:515
+msgid "Swatch Color"
+msgstr "Renk Örneği"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "Swatches"
+msgstr "Renk Örnekleri"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:511
+msgid "Swatch Icon Size"
+msgstr "Renk Örneği Simge Boyutu"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:512
+msgid "Swatch Radius"
+msgstr "Renk Örneği Yarıçapı"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:513
+msgid "Swatch Shape"
+msgstr "Renk Örneği Şekli"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:514
+msgid "Swatch Style"
+msgstr "Renk Örneği Stili"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:348 src/Admin/AdminManager.php:497 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:95
+msgid "Taxonomy"
+msgstr "Taksonomi"
+
+#: src/Admin/AdminManager.php:266
+msgid "Taxonomy Logic"
+msgstr "Sınıflandırma Mantığı"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Term Sorting"
+msgstr "Terim Sıralaması"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:442
+msgid "Text + SKU"
+msgstr "Metin + SKU"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:442
+msgid "Text Only"
+msgstr "Yalnızca Metin"
+
+#: src/Integrations/Widget/FilterWidget.php:37
+msgid "Title"
+msgstr "Başlık"
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:46
+msgid "Title Text"
+msgstr "Başlık Metni"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:384
+msgid "Toggle children"
+msgstr "Çocukları aç / kapat"
+
+#: src/Frontend/FrontendManager.php:145 src/Frontend/FrontendManager.php:167
+msgid "Too many requests."
+msgstr "Çok fazla istek var."
+
+#: src/Admin/AdminManager.php:315
+msgid "Top of form"
+msgstr "Formun zirvesi"
+
+#: src/Admin/AdminManager.php:292
+msgid "Try to inherit typography/colors from active theme."
+msgstr "Tipografiyi/renkleri etkin temadan devralmayı deneyin."
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "UI Type"
+msgstr "Kullanıcı Arayüzü Türü"
+
+#: src/Admin/AdminManager.php:213
+msgid "Usage"
+msgstr "Kullanım"
+
+#: src/Admin/AdminManager.php:333
+msgid "Widget:"
+msgstr "Widget'ı:"
+

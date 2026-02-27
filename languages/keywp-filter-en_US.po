@@ -1,0 +1,719 @@
+msgid ""
+msgstr "Project-Id-Version: KeyWP Filter 1.0.0\\nReport-Msgid-Bugs-To: \\nPOT-Creation-Date: 2026-02-27 18:00+0000\\nPO-Revision-Date: 2026-02-27 18:00+0000\\nLast-Translator: KeyWP\\nLanguage-Team: KeyWP\\nLanguage: en_US\\nMIME-Version: 1.0\\nContent-Type: text/plain; charset=UTF-8\\nContent-Transfer-Encoding: 8bit\\nX-Generator: KeyWP Auto i18n\\nX-Domain: keywp-filter\\nPlural-Forms: nplurals=2; plural=(n != 1);\\n"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:590
+msgid "%d stars & up"
+msgstr "%d stars & up"
+
+#: src/Admin/AdminManager.php:99
+msgid "%d terms selected"
+msgstr "%d terms selected"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:131
+msgid "1 star & up"
+msgstr "1 star & up"
+
+#: src/Admin/AdminManager.php:98
+msgid "1 term selected"
+msgstr "1 term selected"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:130
+msgid "2 stars & up"
+msgstr "2 stars & up"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:129
+msgid "3 stars & up"
+msgstr "3 stars & up"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:128
+msgid "4 stars & up"
+msgstr "4 stars & up"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:127
+msgid "5 stars"
+msgstr "5 stars"
+
+#: src/Admin/AdminManager.php:293
+msgid "Accent Color"
+msgstr "Accent Color"
+
+#: src/Admin/AdminManager.php:525 src/Admin/AdminManager.php:629 src/Admin/AdminManager.php:703
+msgid "Access denied."
+msgstr "Access denied."
+
+#: src/Integrations/Shortcode/FilterShortcode.php:639
+msgid "Active filters:"
+msgstr "Active filters:"
+
+#: src/Admin/AdminManager.php:315
+msgid "Active Filters Position"
+msgstr "Active Filters Position"
+
+#: src/Admin/AdminManager.php:247
+msgid "Add Filter +"
+msgstr "Add Filter +"
+
+#: src/Admin/AdminManager.php:256 src/Integrations/Shortcode/FilterShortcode.php:338
+msgid "All"
+msgstr "All"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:126
+msgid "All ratings"
+msgstr "All ratings"
+
+#: src/Admin/AdminManager.php:309
+msgid "Apply Button Text"
+msgstr "Apply Button Text"
+
+#: src/Admin/AdminManager.php:145 src/Admin/AdminManager.php:309 src/Admin/AdminManager.php:652 src/Infrastructure/MigrationManager.php:46 src/Integrations/Shortcode/FilterShortcode.php:56
+msgid "Apply Filters"
+msgstr "Apply Filters"
+
+#: src/Admin/AdminManager.php:308
+msgid "Apply filters immediately when user changes a filter."
+msgstr "Apply filters immediately when user changes a filter."
+
+#: src/Admin/AdminManager.php:295
+msgid "Border Color"
+msgstr "Border Color"
+
+#: src/Admin/AdminManager.php:307
+msgid "Border Width"
+msgstr "Border Width"
+
+#: src/Admin/AdminManager.php:315
+msgid "Bottom of form"
+msgstr "Bottom of form"
+
+#: src/Admin/AdminManager.php:328
+msgid "Build your filters in the Filters tab and save."
+msgstr "Build your filters in the Filters tab and save."
+
+#: src/Admin/AdminManager.php:294
+msgid "Button Text Color"
+msgstr "Button Text Color"
+
+#: src/Infrastructure/FilterSetStore.php:105 src/Infrastructure/MigrationManager.php:122
+msgid "Categories"
+msgstr "Categories"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:513
+msgid "Circle"
+msgstr "Circle"
+
+#: src/Admin/AdminManager.php:316
+msgid "Cleanup On Uninstall"
+msgstr "Cleanup On Uninstall"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:663
+msgid "Clear"
+msgstr "Clear"
+
+#: src/Admin/AdminManager.php:102 src/Integrations/Shortcode/FilterShortcode.php:669
+msgid "Clear all"
+msgstr "Clear all"
+
+#: src/Admin/AdminManager.php:234
+msgid "Collapse All"
+msgstr "Collapse All"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:506
+msgid "Collapsed by default"
+msgstr "Collapsed by default"
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:34
+msgid "Content"
+msgstr "Content"
+
+#: src/Admin/AdminManager.php:254
+msgid "Context Type"
+msgstr "Context Type"
+
+#: src/Admin/AdminManager.php:265
+msgid "Context Value (slug)"
+msgstr "Context Value (slug)"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Count High-Low"
+msgstr "Count High-Low"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Count Low-High"
+msgstr "Count Low-High"
+
+#: src/Admin/AdminManager.php:53 src/Admin/AdminManager.php:54
+msgid "Debug"
+msgstr "Debug"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Default"
+msgstr "Default"
+
+#: src/Admin/AdminManager.php:613 src/Infrastructure/FilterSetStore.php:202 src/Infrastructure/FilterSetStore.php:265 src/Infrastructure/FilterSetStore.php:91 src/Infrastructure/MigrationManager.php:149
+msgid "Default Filter Set"
+msgstr "Default Filter Set"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:144
+msgid "Default sorting"
+msgstr "Default sorting"
+
+#: src/Admin/AdminManager.php:222
+msgid "Delete"
+msgstr "Delete"
+
+#: src/Admin/AdminManager.php:316
+msgid "Delete all plugin data when plugin is uninstalled."
+msgstr "Delete all plugin data when plugin is uninstalled."
+
+#: src/Admin/AdminManager.php:310
+msgid "Display reset action under the filters."
+msgstr "Display reset action under the filters."
+
+#: src/Admin/AdminManager.php:314
+msgid "Display selected filters as removable chips."
+msgstr "Display selected filters as removable chips."
+
+#: assets/js/block.js:9
+msgid "Displays the KeyWP WooCommerce product filter form."
+msgstr "Displays the KeyWP WooCommerce product filter form."
+
+#: src/Admin/AdminManager.php:748
+msgid "Download Diagnostic Export"
+msgstr "Download Diagnostic Export"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:357 src/Admin/AdminManager.php:378 src/Admin/AdminManager.php:397 src/Admin/AdminManager.php:415 src/Admin/AdminManager.php:434 src/Admin/AdminManager.php:488
+msgid "Drag to reorder"
+msgstr "Drag to reorder"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "Dropdown"
+msgstr "Dropdown"
+
+#: src/Admin/AdminManager.php:222 src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:358 src/Admin/AdminManager.php:379 src/Admin/AdminManager.php:398 src/Admin/AdminManager.php:416 src/Admin/AdminManager.php:435 src/Admin/AdminManager.php:489
+msgid "Duplicate"
+msgstr "Duplicate"
+
+#: src/Admin/AdminManager.php:312
+msgid "Enable AJAX Filtering"
+msgstr "Enable AJAX Filtering"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:505
+msgid "Enable collapse/expand"
+msgstr "Enable collapse/expand"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:504
+msgid "Enable hierarchy display"
+msgstr "Enable hierarchy display"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:507
+msgid "Enable more/less button"
+msgstr "Enable more/less button"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:509
+msgid "Enable search in terms"
+msgstr "Enable search in terms"
+
+#: src/Admin/AdminManager.php:233
+msgid "Expand All"
+msgstr "Expand All"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:372 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:90 src/Infrastructure/FilterSetStore.php:365 src/Integrations/Shortcode/FilterShortcode.php:162 src/Integrations/Shortcode/FilterShortcode.php:535
+msgid "Featured"
+msgstr "Featured"
+
+#: src/Admin/AdminManager.php:94
+msgid "Filter"
+msgstr "Filter"
+
+#: src/Admin/AdminManager.php:44 src/Admin/AdminManager.php:45
+msgid "Filter Builder"
+msgstr "Filter Builder"
+
+#: assets/js/block.js:30
+msgid "Filter form will be rendered on the frontend."
+msgstr "Filter form will be rendered on the frontend."
+
+#: src/Admin/AdminManager.php:308
+msgid "Filter On Click"
+msgstr "Filter On Click"
+
+#: src/Admin/AdminManager.php:220
+msgid "Filter Preset"
+msgstr "Filter Preset"
+
+#: src/Admin/AdminManager.php:211
+msgid "Filter Presets"
+msgstr "Filter Presets"
+
+#: src/Admin/AdminManager.php:312
+msgid "Filter products without page reload."
+msgstr "Filter products without page reload."
+
+#: src/Admin/AdminManager.php:226 src/Admin/AdminManager.php:231
+msgid "Filters"
+msgstr "Filters"
+
+#: src/Admin/AdminManager.php:246
+msgid "Filter Type"
+msgstr "Filter Type"
+
+#: src/Admin/AdminManager.php:303
+msgid "Font Size"
+msgstr "Font Size"
+
+#: src/Admin/AdminManager.php:296
+msgid "Form Background Color"
+msgstr "Form Background Color"
+
+#: src/Admin/AdminManager.php:297
+msgid "Form Text Color"
+msgstr "Form Text Color"
+
+#: src/Admin/AdminManager.php:227
+msgid "General"
+msgstr "General"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:518
+msgid "Hidden Terms"
+msgstr "Hidden Terms"
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:41
+msgid "Hide"
+msgstr "Hide"
+
+#: src/Admin/AdminManager.php:326
+msgid "How To Use"
+msgstr "How To Use"
+
+#: src/Admin/AdminManager.php:292
+msgid "Inherit From Theme"
+msgstr "Inherit From Theme"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:508
+msgid "Initial visible terms"
+msgstr "Initial visible terms"
+
+#: src/Admin/AdminManager.php:298
+msgid "Input Background Color"
+msgstr "Input Background Color"
+
+#: src/Admin/AdminManager.php:299
+msgid "Input Text Color"
+msgstr "Input Text Color"
+
+#: src/Admin/AdminManager.php:33 src/Admin/AdminManager.php:34
+msgid "KeyWP Filter"
+msgstr "KeyWP Filter"
+
+#: src/Admin/AdminManager.php:739
+msgid "KeyWP Filter Debug"
+msgstr "KeyWP Filter Debug"
+
+#: keywp-filter.php:54
+msgid "KeyWP Filter requires WooCommerce to be installed and active."
+msgstr "KeyWP Filter requires WooCommerce to be installed and active."
+
+#: src/Admin/AdminManager.php:333 src/Integrations/Widget/FilterWidget.php:14
+msgid "KeyWP Filter Widget"
+msgstr "KeyWP Filter Widget"
+
+#: assets/js/block.js:26 assets/js/block.js:8 src/Integrations/Elementor/FilterElementorWidget.php:18
+msgid "KeyWP Product Filter"
+msgstr "KeyWP Product Filter"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:365 src/Admin/AdminManager.php:385 src/Admin/AdminManager.php:404 src/Admin/AdminManager.php:422 src/Admin/AdminManager.php:441 src/Admin/AdminManager.php:496
+msgid "Label"
+msgstr "Label"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:145 src/Integrations/Shortcode/FilterShortcode.php:952
+msgid "Latest"
+msgstr "Latest"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "List"
+msgstr "List"
+
+#: src/Admin/AdminManager.php:334
+msgid "Lite and Pro share the same UI language. Pro adds advanced capabilities on top of this builder."
+msgstr "Lite and Pro share the same UI language. Pro adds advanced capabilities on top of this builder."
+
+#: src/Integrations/Shortcode/FilterShortcode.php:208
+msgid "Max"
+msgstr "Max"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:204
+msgid "Min"
+msgstr "Min"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:366
+msgid "Min/Max Inputs"
+msgstr "Min/Max Inputs"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:443 src/Admin/AdminManager.php:96
+msgid "Minimum Characters"
+msgstr "Minimum Characters"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "Multi Dropdown"
+msgstr "Multi Dropdown"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:150 src/Integrations/Shortcode/FilterShortcode.php:962
+msgid "Name: A to Z"
+msgstr "Name: A to Z"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:151 src/Integrations/Shortcode/FilterShortcode.php:964
+msgid "Name: Z to A"
+msgstr "Name: Z to A"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Name A-Z"
+msgstr "Name A-Z"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Name Z-A"
+msgstr "Name Z-A"
+
+#: src/Admin/AdminManager.php:222
+msgid "New"
+msgstr "New"
+
+#: src/Frontend/FrontendManager.php:263
+msgid "No products found."
+msgstr "No products found."
+
+#: src/Admin/AdminManager.php:97
+msgid "No terms selected"
+msgstr "No terms selected"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:372 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:89 src/Infrastructure/FilterSetStore.php:362 src/Integrations/Shortcode/FilterShortcode.php:162 src/Integrations/Shortcode/FilterShortcode.php:535
+msgid "Only In Stock"
+msgstr "Only In Stock"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:372 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:88 src/Infrastructure/FilterSetStore.php:359 src/Integrations/Shortcode/FilterShortcode.php:162 src/Integrations/Shortcode/FilterShortcode.php:535
+msgid "Only On Sale"
+msgstr "Only On Sale"
+
+#: src/Admin/AdminManager.php:330
+msgid "Or add the KeyWP Filter Widget from Appearance > Widgets."
+msgstr "Or add the KeyWP Filter Widget from Appearance > Widgets."
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:514
+msgid "Outline"
+msgstr "Outline"
+
+#: src/Admin/AdminManager.php:329
+msgid "Place shortcode [keywp_filter] in the shop sidebar/content."
+msgstr "Place shortcode [keywp_filter] in the shop sidebar/content."
+
+#: keywp-filter.php:55
+msgid "Plugin dependency missing"
+msgstr "Plugin dependency missing"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:148 src/Integrations/Shortcode/FilterShortcode.php:958
+msgid "Popularity"
+msgstr "Popularity"
+
+#: src/Admin/AdminManager.php:246 src/Integrations/Shortcode/FilterShortcode.php:204 src/Integrations/Shortcode/FilterShortcode.php:208 src/Integrations/Shortcode/FilterShortcode.php:460 src/Integrations/Shortcode/FilterShortcode.php:468
+msgid "Price"
+msgstr "Price"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:147 src/Integrations/Shortcode/FilterShortcode.php:956
+msgid "Price: high to low"
+msgstr "Price: high to low"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:146 src/Integrations/Shortcode/FilterShortcode.php:954
+msgid "Price: low to high"
+msgstr "Price: low to high"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:348 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:87 src/Infrastructure/FilterSetStore.php:356 src/Infrastructure/FilterSetStore.php:99 src/Infrastructure/MigrationManager.php:113 src/Integrations/Shortcode/FilterShortcode.php:183
+msgid "Price Range"
+msgstr "Price Range"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:366
+msgid "Price UI Type"
+msgstr "Price UI Type"
+
+#: src/Admin/AdminManager.php:258
+msgid "Product Category"
+msgstr "Product Category"
+
+#: src/Admin/AdminManager.php:202 src/Integrations/Elementor/FilterElementorWidget.php:48 src/Integrations/Elementor/FilterElementorWidget.php:49 src/Integrations/Elementor/FilterElementorWidget.php:62 src/Integrations/Shortcode/FilterShortcode.php:78
+msgid "Product Filters"
+msgstr "Product Filters"
+
+#: src/Frontend/FrontendManager.php:491
+msgid "Product Pagination"
+msgstr "Product Pagination"
+
+#: src/Admin/AdminManager.php:259
+msgid "Product Tag"
+msgstr "Product Tag"
+
+#: src/Admin/AdminManager.php:203
+msgid "Professional WooCommerce filtering for Lite edition."
+msgstr "Professional WooCommerce filtering for Lite edition."
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "Radio"
+msgstr "Radio"
+
+#: src/Admin/AdminManager.php:304
+msgid "Radius"
+msgstr "Radius"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:366
+msgid "Range Slider"
+msgstr "Range Slider"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:391 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:93 src/Infrastructure/FilterSetStore.php:371 src/Integrations/Shortcode/FilterShortcode.php:114 src/Integrations/Shortcode/FilterShortcode.php:149 src/Integrations/Shortcode/FilterShortcode.php:581 src/Integrations/Shortcode/FilterShortcode.php:960
+msgid "Rating"
+msgstr "Rating"
+
+#: src/Admin/AdminManager.php:270 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:359 src/Admin/AdminManager.php:380 src/Admin/AdminManager.php:399 src/Admin/AdminManager.php:417 src/Admin/AdminManager.php:436 src/Admin/AdminManager.php:490
+msgid "Remove"
+msgstr "Remove"
+
+#: src/Admin/AdminManager.php:147 src/Admin/AdminManager.php:311 src/Admin/AdminManager.php:654 src/Infrastructure/MigrationManager.php:48 src/Integrations/Shortcode/FilterShortcode.php:58
+msgid "Reset"
+msgstr "Reset"
+
+#: src/Admin/AdminManager.php:300
+msgid "Reset Button Background"
+msgstr "Reset Button Background"
+
+#: src/Admin/AdminManager.php:302
+msgid "Reset Button Border Color"
+msgstr "Reset Button Border Color"
+
+#: src/Admin/AdminManager.php:311
+msgid "Reset Button Text"
+msgstr "Reset Button Text"
+
+#: src/Admin/AdminManager.php:301
+msgid "Reset Button Text Color"
+msgstr "Reset Button Text Color"
+
+#: src/Admin/AdminManager.php:320
+msgid "Reset To Default Preset"
+msgstr "Reset To Default Preset"
+
+#: src/Frontend/FrontendManager.php:68
+msgid "Results:"
+msgstr "Results:"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:80
+msgid "Results: %d"
+msgstr "Results: %d"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:513
+msgid "Rounded"
+msgstr "Rounded"
+
+#: src/Admin/AdminManager.php:306
+msgid "Row Spacing"
+msgstr "Row Spacing"
+
+#: src/Admin/AdminManager.php:206 src/Admin/AdminManager.php:282
+msgid "Save"
+msgstr "Save"
+
+#: src/Admin/AdminManager.php:319
+msgid "Save Settings"
+msgstr "Save Settings"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:260 src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:427 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:92 src/Infrastructure/FilterSetStore.php:374 src/Integrations/Shortcode/FilterShortcode.php:102 src/Integrations/Shortcode/FilterShortcode.php:604
+msgid "Search"
+msgstr "Search"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:442
+msgid "Search In"
+msgstr "Search In"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:104
+msgid "Search products..."
+msgstr "Search products..."
+
+#: src/Integrations/Shortcode/FilterShortcode.php:104
+msgid "Search SKU..."
+msgstr "Search SKU..."
+
+#: src/Admin/AdminManager.php:100 src/Integrations/Shortcode/FilterShortcode.php:355
+msgid "Search terms..."
+msgstr "Search terms..."
+
+#: src/Integrations/Shortcode/FilterShortcode.php:333
+msgid "Select %s"
+msgstr "Select %s"
+
+#: src/Admin/AdminManager.php:101
+msgid "Select all"
+msgstr "Select all"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:516
+msgid "Selected Swatch Color"
+msgstr "Selected Swatch Color"
+
+#: src/Admin/AdminManager.php:253
+msgid "Set Name"
+msgstr "Set Name"
+
+#: src/Admin/AdminManager.php:212
+msgid "Settings"
+msgstr "Settings"
+
+#: src/Admin/AdminManager.php:257
+msgid "Shop"
+msgstr "Shop"
+
+#: src/Admin/AdminManager.php:332
+msgid "Shortcode:"
+msgstr "Shortcode:"
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:40
+msgid "Show"
+msgstr "Show"
+
+#: src/Admin/AdminManager.php:314
+msgid "Show Active Filters"
+msgstr "Show Active Filters"
+
+#: src/Admin/AdminManager.php:277 src/Admin/AdminManager.php:405
+msgid "Show count next to options"
+msgstr "Show count next to options"
+
+#: src/Admin/AdminManager.php:272 src/Admin/AdminManager.php:273 src/Admin/AdminManager.php:274 src/Admin/AdminManager.php:386
+msgid "Show count next to switch"
+msgstr "Show count next to switch"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:510
+msgid "Show count next to terms"
+msgstr "Show count next to terms"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:402
+msgid "Show less"
+msgstr "Show less"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:402
+msgid "Show more"
+msgstr "Show more"
+
+#: src/Admin/AdminManager.php:310
+msgid "Show Reset Button"
+msgstr "Show Reset Button"
+
+#: src/Admin/AdminManager.php:313
+msgid "Show Results Count"
+msgstr "Show Results Count"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:517
+msgid "Show term text in swatches"
+msgstr "Show term text in swatches"
+
+#: src/Admin/AdminManager.php:313
+msgid "Show the results count in filter box."
+msgstr "Show the results count in filter box."
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:38
+msgid "Show Title"
+msgstr "Show Title"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:442
+msgid "SKU Only"
+msgstr "SKU Only"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:514
+msgid "Solid"
+msgstr "Solid"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:275 src/Admin/AdminManager.php:410 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:91 src/Infrastructure/FilterSetStore.php:368 src/Integrations/Shortcode/FilterShortcode.php:139 src/Integrations/Shortcode/FilterShortcode.php:559
+msgid "Sort By"
+msgstr "Sort By"
+
+#: src/Admin/AdminManager.php:305
+msgid "Spacing"
+msgstr "Spacing"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:513
+msgid "Square"
+msgstr "Square"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:515
+msgid "Swatch Color"
+msgstr "Swatch Color"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "Swatches"
+msgstr "Swatches"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:511
+msgid "Swatch Icon Size"
+msgstr "Swatch Icon Size"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:512
+msgid "Swatch Radius"
+msgstr "Swatch Radius"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:513
+msgid "Swatch Shape"
+msgstr "Swatch Shape"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:514
+msgid "Swatch Style"
+msgstr "Swatch Style"
+
+#: src/Admin/AdminManager.php:246 src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:348 src/Admin/AdminManager.php:497 src/Admin/AdminManager.php:543 src/Admin/AdminManager.php:95
+msgid "Taxonomy"
+msgstr "Taxonomy"
+
+#: src/Admin/AdminManager.php:266
+msgid "Taxonomy Logic"
+msgstr "Taxonomy Logic"
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:503
+msgid "Term Sorting"
+msgstr "Term Sorting"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:442
+msgid "Text + SKU"
+msgstr "Text + SKU"
+
+#: src/Admin/AdminManager.php:276 src/Admin/AdminManager.php:442
+msgid "Text Only"
+msgstr "Text Only"
+
+#: src/Integrations/Widget/FilterWidget.php:37
+msgid "Title"
+msgstr "Title"
+
+#: src/Integrations/Elementor/FilterElementorWidget.php:46
+msgid "Title Text"
+msgstr "Title Text"
+
+#: src/Integrations/Shortcode/FilterShortcode.php:384
+msgid "Toggle children"
+msgstr "Toggle children"
+
+#: src/Frontend/FrontendManager.php:145 src/Frontend/FrontendManager.php:167
+msgid "Too many requests."
+msgstr "Too many requests."
+
+#: src/Admin/AdminManager.php:315
+msgid "Top of form"
+msgstr "Top of form"
+
+#: src/Admin/AdminManager.php:292
+msgid "Try to inherit typography/colors from active theme."
+msgstr "Try to inherit typography/colors from active theme."
+
+#: src/Admin/AdminManager.php:271 src/Admin/AdminManager.php:502
+msgid "UI Type"
+msgstr "UI Type"
+
+#: src/Admin/AdminManager.php:213
+msgid "Usage"
+msgstr "Usage"
+
+#: src/Admin/AdminManager.php:333
+msgid "Widget:"
+msgstr "Widget:"
+
