@@ -43,6 +43,16 @@ Lite features included now:
 
 Pro version (separate plugin) is planned to add more advanced conditions, templates, analytics, import/export, and integrations.
 
+Third-party libraries bundled in this plugin:
+- Ion.RangeSlider (v2.3.1), MIT License
+  - Source: https://github.com/IonDen/ion.rangeSlider
+  - Local files: `assets/vendor/ion-rangeslider/ion.rangeSlider.min.js`, `assets/vendor/ion-rangeslider/ion.rangeSlider.min.css`
+- Pickr (v1.8.2), MIT License
+  - Source: https://github.com/simonwep/pickr
+  - Local files: `assets/vendor/pickr/pickr.min.js`, `assets/vendor/pickr/themes/monolith.min.css`
+
+License and attribution details are documented in `THIRD-PARTY-LICENSES.txt`.
+
 == Installation ==
 
 1. Upload the plugin folder to `/wp-content/plugins/`.

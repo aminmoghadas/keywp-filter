@@ -1,0 +1,31 @@
+KeyWP Filter - Third Party Libraries
+====================================
+
+This plugin bundles the following third-party libraries:
+
+1) Ion.RangeSlider
+------------------
+- Name: Ion.RangeSlider
+- Version: 2.3.1
+- License: MIT
+- Copyright: Denis Ineshin
+- Source repository: https://github.com/IonDen/ion.rangeSlider
+- Files used:
+  - assets/vendor/ion-rangeslider/ion.rangeSlider.min.js
+  - assets/vendor/ion-rangeslider/ion.rangeSlider.min.css
+
+2) Pickr
+--------
+- Name: Pickr
+- Version: 1.8.2
+- License: MIT
+- Copyright: Simon Weissenberger
+- Source repository: https://github.com/simonwep/pickr
+- Files used:
+  - assets/vendor/pickr/pickr.min.js
+  - assets/vendor/pickr/themes/monolith.min.css
+
+Notes
+-----
+- No external CDN is required at runtime; all listed assets are bundled locally.
+- The plugin itself is licensed under GPL-2.0-or-later.
