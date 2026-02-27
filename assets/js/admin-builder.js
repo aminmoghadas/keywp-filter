@@ -1,6 +1,18 @@
 (function ($) {
   'use strict';
   var taxTermsMap = {};
+  var adminI18n = (typeof KeywpFilterAdmin !== 'undefined' && KeywpFilterAdmin && KeywpFilterAdmin.i18n) ? KeywpFilterAdmin.i18n : {};
+
+  function t(key, fallback) {
+    if (Object.prototype.hasOwnProperty.call(adminI18n, key) && String(adminI18n[key] || '') !== '') {
+      return String(adminI18n[key]);
+    }
+    return String(fallback || '');
+  }
+
+  function sprintf(text, value) {
+    return String(text || '').replace('%d', String(value));
+  }
 
   function switchMainTab($tab) {
     var tab = $tab.data('kpf-tab');
@@ -148,15 +160,15 @@
       var type = $row.find('input[name*="[type]"]').val();
       if (type === 'price' || type === 'on_sale' || type === 'in_stock' || type === 'featured' || type === 'sort' || type === 'search' || type === 'rating') {
         var defaults = {
-          price: 'Price Range',
-          on_sale: 'Only On Sale',
-          in_stock: 'Only In Stock',
-          featured: 'Featured',
-          sort: 'Sort By',
-          search: 'Search',
-          rating: 'Rating'
+          price: t('priceRange', 'Price Range'),
+          on_sale: t('onlyOnSale', 'Only On Sale'),
+          in_stock: t('onlyInStock', 'Only In Stock'),
+          featured: t('featured', 'Featured'),
+          sort: t('sortBy', 'Sort By'),
+          search: t('search', 'Search'),
+          rating: t('rating', 'Rating')
         };
-        var labelText = $row.find('input[name*="[label]"]').val() || defaults[type] || 'Filter';
+        var labelText = $row.find('input[name*="[label]"]').val() || defaults[type] || t('filter', 'Filter');
         $row.find('.kpf-tax-title').text(String(labelText));
         return;
       }
@@ -165,7 +177,7 @@
         $row.find('.kpf-tax-title').text(String(customLabel));
         return;
       }
-      var taxLabel = $row.find('select[name*="[settings][taxonomy]"] option:selected').text() || 'Taxonomy';
+      var taxLabel = $row.find('select[name*="[settings][taxonomy]"] option:selected').text() || t('taxonomy', 'Taxonomy');
       $row.find('.kpf-tax-title').text(taxLabel);
     });
   }
@@ -236,7 +248,7 @@
       return;
     }
     var minName = modeName.replace('[settings][mode]', '[settings][min_chars]');
-    var $label = $('<label>Minimum Characters <input type="number" min="1" max="10" value="3" /></label>');
+    var $label = $('<label>' + t('minimumCharacters', 'Minimum Characters') + ' <input type="number" min="1" max="10" value="3" /></label>');
     $label.find('input').attr('name', minName);
     $grid.append($label);
   }
@@ -280,11 +292,11 @@
     }
     var count = Array.isArray($picker.val()) ? $picker.val().length : 0;
     if (count === 0) {
-      $summary.text('No terms selected');
+      $summary.text(t('noTermsSelected', 'No terms selected'));
     } else if (count === 1) {
-      $summary.text('1 term selected');
+      $summary.text(t('oneTermSelected', '1 term selected'));
     } else {
-      $summary.text(String(count) + ' terms selected');
+      $summary.text(sprintf(t('termsSelected', '%d terms selected'), count));
     }
   }
 
@@ -296,12 +308,12 @@
 
     $wrap = $('<div class="kpf-hidden-terms-wrap"></div>');
     var $toolbar = $('<div class="kpf-hidden-terms-toolbar"></div>');
-    var $search = $('<input type="text" class="kpf-hidden-terms-search" placeholder="Search terms..." />');
+    var $search = $('<input type="text" class="kpf-hidden-terms-search" placeholder="' + t('searchTerms', 'Search terms...') + '" />');
     var $actions = $('<div class="kpf-hidden-terms-actions"></div>');
-    var $selectAll = $('<button type="button" class="button button-secondary button-small kpf-hidden-select-all">Select all</button>');
-    var $clear = $('<button type="button" class="button button-small kpf-hidden-clear-all">Clear all</button>');
+    var $selectAll = $('<button type="button" class="button button-secondary button-small kpf-hidden-select-all">' + t('selectAll', 'Select all') + '</button>');
+    var $clear = $('<button type="button" class="button button-small kpf-hidden-clear-all">' + t('clearAll', 'Clear all') + '</button>');
     var $picker = $('<select class="kpf-hidden-terms-picker" multiple size="8"></select>');
-    var $summary = $('<div class="kpf-hidden-terms-summary">No terms selected</div>');
+    var $summary = $('<div class="kpf-hidden-terms-summary">' + t('noTermsSelected', 'No terms selected') + '</div>');
 
     $actions.append($selectAll).append($clear);
     $toolbar.append($search).append($actions);

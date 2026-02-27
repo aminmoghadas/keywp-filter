@@ -88,7 +88,7 @@ final class FilterSetStore
         }
 
         $this->savePrimarySet([
-            'name' => 'Default Filter Set',
+            'name' => (string) __('Default Filter Set', 'keywp-filter'),
             'context_type' => 'all',
             'context_value' => '',
             'tax_relation' => 'AND',
@@ -96,13 +96,13 @@ final class FilterSetStore
                 [
                     'id' => 'price_1',
                     'type' => 'price',
-                    'label' => 'Price Range',
+                    'label' => (string) __('Price Range', 'keywp-filter'),
                     'settings' => ['mode' => 'inputs'],
                 ],
                 [
                     'id' => 'tax_1',
                     'type' => 'taxonomy',
-                    'label' => 'Categories',
+                    'label' => (string) __('Categories', 'keywp-filter'),
                     'settings' => [
                         'taxonomy' => 'product_cat',
                         'ui' => 'dropdown',
@@ -199,7 +199,7 @@ final class FilterSetStore
 
         return [
             'id' => (int) ($row['id'] ?? 0),
-            'name' => isset($row['name']) ? (string) $row['name'] : 'Default Filter Set',
+            'name' => isset($row['name']) ? (string) $row['name'] : (string) __('Default Filter Set', 'keywp-filter'),
             'context_type' => isset($row['context_type']) ? (string) $row['context_type'] : 'all',
             'context_value' => isset($row['context_value']) ? (string) $row['context_value'] : '',
             'tax_relation' => $taxRelation,
@@ -262,7 +262,7 @@ final class FilterSetStore
         }
 
         return [
-            'name' => isset($set['name']) ? sanitize_text_field((string) $set['name']) : 'Default Filter Set',
+            'name' => isset($set['name']) ? sanitize_text_field((string) $set['name']) : (string) __('Default Filter Set', 'keywp-filter'),
             'context_type' => isset($set['context_type']) ? sanitize_key((string) $set['context_type']) : 'all',
             'context_value' => isset($set['context_value']) ? sanitize_title((string) $set['context_value']) : '',
             'tax_relation' => $taxRelation,
@@ -353,25 +353,25 @@ final class FilterSetStore
     private function defaultLabelForType(string $type): string
     {
         if ($type === 'price') {
-            return 'Price Range';
+            return (string) __('Price Range', 'keywp-filter');
         }
         if ($type === 'on_sale') {
-            return 'Only On Sale';
+            return (string) __('Only On Sale', 'keywp-filter');
         }
         if ($type === 'in_stock') {
-            return 'Only In Stock';
+            return (string) __('Only In Stock', 'keywp-filter');
         }
         if ($type === 'featured') {
-            return 'Featured';
+            return (string) __('Featured', 'keywp-filter');
         }
         if ($type === 'sort') {
-            return 'Sort By';
+            return (string) __('Sort By', 'keywp-filter');
         }
         if ($type === 'rating') {
-            return 'Rating';
+            return (string) __('Rating', 'keywp-filter');
         }
         if ($type === 'search') {
-            return 'Search';
+            return (string) __('Search', 'keywp-filter');
         }
 
         return 'Taxonomy';

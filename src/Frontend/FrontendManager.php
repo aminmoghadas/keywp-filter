@@ -64,6 +64,9 @@ final class FrontendManager implements Registrable
             'hasSelect2' => $hasSelect2,
             'filterOnClick' => ! empty($settings['filter_on_click']),
             'ajaxEnabled' => ! array_key_exists('ajax_enabled', $settings) || ! empty($settings['ajax_enabled']),
+            'i18n' => [
+                'resultsPrefix' => (string) __('Results:', 'keywp-filter'),
+            ],
         ]);
 
         wp_enqueue_style('keywp-ion-range-slider');

@@ -82,6 +82,26 @@ final class AdminManager implements Registrable
         wp_enqueue_style('keywp-filter-admin', KEYWP_FILTER_URL . 'assets/css/admin.css', [], KEYWP_FILTER_VERSION);
         wp_enqueue_script('keywp-pickr', KEYWP_FILTER_URL . 'assets/vendor/pickr/pickr.min.js', [], '1.9.1', true);
         wp_enqueue_script('keywp-filter-admin-builder', KEYWP_FILTER_URL . 'assets/js/admin-builder.js', ['jquery', 'jquery-ui-sortable', 'keywp-pickr'], KEYWP_FILTER_VERSION, true);
+        wp_localize_script('keywp-filter-admin-builder', 'KeywpFilterAdmin', [
+            'i18n' => [
+                'priceRange' => (string) __('Price Range', 'keywp-filter'),
+                'onlyOnSale' => (string) __('Only On Sale', 'keywp-filter'),
+                'onlyInStock' => (string) __('Only In Stock', 'keywp-filter'),
+                'featured' => (string) __('Featured', 'keywp-filter'),
+                'sortBy' => (string) __('Sort By', 'keywp-filter'),
+                'search' => (string) __('Search', 'keywp-filter'),
+                'rating' => (string) __('Rating', 'keywp-filter'),
+                'filter' => (string) __('Filter', 'keywp-filter'),
+                'taxonomy' => (string) __('Taxonomy', 'keywp-filter'),
+                'minimumCharacters' => (string) __('Minimum Characters', 'keywp-filter'),
+                'noTermsSelected' => (string) __('No terms selected', 'keywp-filter'),
+                'oneTermSelected' => (string) __('1 term selected', 'keywp-filter'),
+                'termsSelected' => (string) __('%d terms selected', 'keywp-filter'),
+                'searchTerms' => (string) __('Search terms...', 'keywp-filter'),
+                'selectAll' => (string) __('Select all', 'keywp-filter'),
+                'clearAll' => (string) __('Clear all', 'keywp-filter'),
+            ],
+        ]);
     }
 
     public function sanitizeSettings(array $input): array
@@ -122,9 +142,9 @@ final class AdminManager implements Registrable
             'border_width' => isset($input['border_width']) ? max(1, min(4, absint($input['border_width']))) : 1,
             'filter_on_click' => ! empty($input['filter_on_click']) ? 1 : 0,
             'ajax_enabled' => ! array_key_exists('ajax_enabled', $input) || ! empty($input['ajax_enabled']) ? 1 : 0,
-            'apply_button_text' => isset($input['apply_button_text']) && trim((string) $input['apply_button_text']) !== '' ? sanitize_text_field((string) $input['apply_button_text']) : 'Apply Filters',
+            'apply_button_text' => isset($input['apply_button_text']) && trim((string) $input['apply_button_text']) !== '' ? sanitize_text_field((string) $input['apply_button_text']) : (string) __('Apply Filters', 'keywp-filter'),
             'show_reset_button' => ! array_key_exists('show_reset_button', $input) || ! empty($input['show_reset_button']) ? 1 : 0,
-            'reset_button_text' => isset($input['reset_button_text']) && trim((string) $input['reset_button_text']) !== '' ? sanitize_text_field((string) $input['reset_button_text']) : 'Reset',
+            'reset_button_text' => isset($input['reset_button_text']) && trim((string) $input['reset_button_text']) !== '' ? sanitize_text_field((string) $input['reset_button_text']) : (string) __('Reset', 'keywp-filter'),
             'show_results_count' => ! array_key_exists('show_results_count', $input) || ! empty($input['show_results_count']) ? 1 : 0,
             'show_active_filters' => ! array_key_exists('show_active_filters', $input) || ! empty($input['show_active_filters']) ? 1 : 0,
             'active_filters_position' => isset($input['active_filters_position']) && in_array((string) $input['active_filters_position'], ['top', 'bottom'], true) ? (string) $input['active_filters_position'] : 'top',
@@ -232,7 +252,13 @@ final class AdminManager implements Registrable
         echo '<table class="form-table"><tbody>';
         echo '<tr><th scope="row">' . esc_html__('Set Name', 'keywp-filter') . '</th><td><input type="text" class="regular-text" name="set_name" value="' . esc_attr((string) $set['name']) . '" /></td></tr>';
         echo '<tr><th scope="row">' . esc_html__('Context Type', 'keywp-filter') . '</th><td><select name="context_type">';
-        foreach (['all' => 'All', 'shop' => 'Shop', 'product_cat' => 'Product Category', 'product_tag' => 'Product Tag', 'search' => 'Search'] as $k => $label) {
+        foreach ([
+            'all' => __('All', 'keywp-filter'),
+            'shop' => __('Shop', 'keywp-filter'),
+            'product_cat' => __('Product Category', 'keywp-filter'),
+            'product_tag' => __('Product Tag', 'keywp-filter'),
+            'search' => __('Search', 'keywp-filter'),
+        ] as $k => $label) {
             echo '<option value="' . esc_attr($k) . '" ' . selected((string) $set['context_type'], $k, false) . '>' . esc_html($label) . '</option>';
         }
         echo '</select></td></tr>';
@@ -280,9 +306,9 @@ final class AdminManager implements Registrable
         echo '<tr><th scope="row">' . esc_html__('Row Spacing', 'keywp-filter') . '</th><td><input type="number" min="6" max="28" name="keywp_filter_settings[row_spacing]" value="' . esc_attr((string) (isset($uiSettings['row_spacing']) ? (int) $uiSettings['row_spacing'] : 14)) . '" /> px</td></tr>';
         echo '<tr><th scope="row">' . esc_html__('Border Width', 'keywp-filter') . '</th><td><input type="number" min="1" max="4" name="keywp_filter_settings[border_width]" value="' . esc_attr((string) (isset($uiSettings['border_width']) ? (int) $uiSettings['border_width'] : 1)) . '" /> px</td></tr>';
         echo '<tr><th scope="row">' . esc_html__('Filter On Click', 'keywp-filter') . '</th><td><label class="kpf-switch"><input type="checkbox" name="keywp_filter_settings[filter_on_click]" value="1" ' . checked(! empty($uiSettings['filter_on_click']), true, false) . ' /><span class="kpf-switch-ui" aria-hidden="true"></span><span class="kpf-switch-text">' . esc_html__('Apply filters immediately when user changes a filter.', 'keywp-filter') . '</span></label></td></tr>';
-        echo '<tr><th scope="row">' . esc_html__('Apply Button Text', 'keywp-filter') . '</th><td><input type="text" class="regular-text" name="keywp_filter_settings[apply_button_text]" value="' . esc_attr(isset($uiSettings['apply_button_text']) ? (string) $uiSettings['apply_button_text'] : 'Apply Filters') . '" /></td></tr>';
+        echo '<tr><th scope="row">' . esc_html__('Apply Button Text', 'keywp-filter') . '</th><td><input type="text" class="regular-text" name="keywp_filter_settings[apply_button_text]" value="' . esc_attr(isset($uiSettings['apply_button_text']) ? (string) $uiSettings['apply_button_text'] : (string) __('Apply Filters', 'keywp-filter')) . '" /></td></tr>';
         echo '<tr><th scope="row">' . esc_html__('Show Reset Button', 'keywp-filter') . '</th><td><label class="kpf-switch"><input type="checkbox" name="keywp_filter_settings[show_reset_button]" value="1" ' . checked(! array_key_exists('show_reset_button', $uiSettings) || ! empty($uiSettings['show_reset_button']), true, false) . ' /><span class="kpf-switch-ui" aria-hidden="true"></span><span class="kpf-switch-text">' . esc_html__('Display reset action under the filters.', 'keywp-filter') . '</span></label></td></tr>';
-        echo '<tr><th scope="row">' . esc_html__('Reset Button Text', 'keywp-filter') . '</th><td><input type="text" class="regular-text" name="keywp_filter_settings[reset_button_text]" value="' . esc_attr(isset($uiSettings['reset_button_text']) ? (string) $uiSettings['reset_button_text'] : 'Reset') . '" /></td></tr>';
+        echo '<tr><th scope="row">' . esc_html__('Reset Button Text', 'keywp-filter') . '</th><td><input type="text" class="regular-text" name="keywp_filter_settings[reset_button_text]" value="' . esc_attr(isset($uiSettings['reset_button_text']) ? (string) $uiSettings['reset_button_text'] : (string) __('Reset', 'keywp-filter')) . '" /></td></tr>';
         echo '<tr><th scope="row">' . esc_html__('Enable AJAX Filtering', 'keywp-filter') . '</th><td><label class="kpf-switch"><input type="checkbox" name="keywp_filter_settings[ajax_enabled]" value="1" ' . checked(! array_key_exists('ajax_enabled', $uiSettings) || ! empty($uiSettings['ajax_enabled']), true, false) . ' /><span class="kpf-switch-ui" aria-hidden="true"></span><span class="kpf-switch-text">' . esc_html__('Filter products without page reload.', 'keywp-filter') . '</span></label></td></tr>';
         echo '<tr><th scope="row">' . esc_html__('Show Results Count', 'keywp-filter') . '</th><td><label class="kpf-switch"><input type="checkbox" name="keywp_filter_settings[show_results_count]" value="1" ' . checked(! array_key_exists('show_results_count', $uiSettings) || ! empty($uiSettings['show_results_count']), true, false) . ' /><span class="kpf-switch-ui" aria-hidden="true"></span><span class="kpf-switch-text">' . esc_html__('Show the results count in filter box.', 'keywp-filter') . '</span></label></td></tr>';
         echo '<tr><th scope="row">' . esc_html__('Show Active Filters', 'keywp-filter') . '</th><td><label class="kpf-switch"><input type="checkbox" name="keywp_filter_settings[show_active_filters]" value="1" ' . checked(! array_key_exists('show_active_filters', $uiSettings) || ! empty($uiSettings['show_active_filters']), true, false) . ' /><span class="kpf-switch-ui" aria-hidden="true"></span><span class="kpf-switch-text">' . esc_html__('Display selected filters as removable chips.', 'keywp-filter') . '</span></label></td></tr>';
@@ -319,7 +345,7 @@ final class AdminManager implements Registrable
     {
         $type = isset($item['type']) ? sanitize_key((string) $item['type']) : '';
         $itemId = isset($item['id']) ? sanitize_key((string) $item['id']) : ($type . '_' . $idx);
-        $label = isset($item['label']) ? sanitize_text_field((string) $item['label']) : ($type === 'price' ? 'Price Range' : 'Taxonomy');
+        $label = isset($item['label']) ? sanitize_text_field((string) $item['label']) : ($type === 'price' ? (string) __('Price Range', 'keywp-filter') : (string) __('Taxonomy', 'keywp-filter'));
         $settings = isset($item['settings']) && is_array($item['settings']) ? $item['settings'] : [];
 
         if ($type === 'price') {
@@ -514,7 +540,7 @@ final class AdminManager implements Registrable
                 if ($id === '') {
                     $id = $type . '_' . (count($items) + 1);
                 }
-                $label = isset($raw['label']) ? sanitize_text_field((string) $raw['label']) : ($type === 'price' ? 'Price Range' : ($type === 'on_sale' ? 'Only On Sale' : ($type === 'in_stock' ? 'Only In Stock' : ($type === 'featured' ? 'Featured' : ($type === 'sort' ? 'Sort By' : ($type === 'search' ? 'Search' : ($type === 'rating' ? 'Rating' : 'Taxonomy')))))));
+                $label = isset($raw['label']) ? sanitize_text_field((string) $raw['label']) : ($type === 'price' ? (string) __('Price Range', 'keywp-filter') : ($type === 'on_sale' ? (string) __('Only On Sale', 'keywp-filter') : ($type === 'in_stock' ? (string) __('Only In Stock', 'keywp-filter') : ($type === 'featured' ? (string) __('Featured', 'keywp-filter') : ($type === 'sort' ? (string) __('Sort By', 'keywp-filter') : ($type === 'search' ? (string) __('Search', 'keywp-filter') : ($type === 'rating' ? (string) __('Rating', 'keywp-filter') : (string) __('Taxonomy', 'keywp-filter'))))))));
                 $settings = [];
                 if ($type === 'price') {
                     $mode = isset($raw['settings']['mode']) ? sanitize_key((string) $raw['settings']['mode']) : 'inputs';
@@ -584,7 +610,7 @@ final class AdminManager implements Registrable
         }
 
         $this->store->savePrimarySet([
-            'name' => isset($_POST['set_name']) ? sanitize_text_field((string) wp_unslash($_POST['set_name'])) : 'Default Filter Set',
+            'name' => isset($_POST['set_name']) ? sanitize_text_field((string) wp_unslash($_POST['set_name'])) : (string) __('Default Filter Set', 'keywp-filter'),
             'context_type' => isset($_POST['context_type']) ? sanitize_key((string) wp_unslash($_POST['context_type'])) : 'all',
             'context_value' => isset($_POST['context_value']) ? sanitize_title((string) wp_unslash($_POST['context_value'])) : '',
             'tax_relation' => isset($_POST['tax_relation']) ? strtoupper(sanitize_key((string) wp_unslash($_POST['tax_relation']))) : 'AND',
@@ -623,9 +649,9 @@ final class AdminManager implements Registrable
             'border_width' => 1,
             'filter_on_click' => 0,
             'ajax_enabled' => 1,
-            'apply_button_text' => 'Apply Filters',
+            'apply_button_text' => (string) __('Apply Filters', 'keywp-filter'),
             'show_reset_button' => 1,
-            'reset_button_text' => 'Reset',
+            'reset_button_text' => (string) __('Reset', 'keywp-filter'),
             'show_results_count' => 1,
             'show_active_filters' => 1,
             'active_filters_position' => 'top',

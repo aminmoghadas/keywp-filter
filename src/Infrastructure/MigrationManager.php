@@ -43,9 +43,9 @@ final class MigrationManager implements Registrable
             'reset_button_border_color' => '#c7d2e4',
             'filter_on_click' => 0,
             'ajax_enabled' => 1,
-            'apply_button_text' => 'Apply Filters',
+            'apply_button_text' => (string) __('Apply Filters', 'keywp-filter'),
             'show_reset_button' => 1,
-            'reset_button_text' => 'Reset',
+            'reset_button_text' => (string) __('Reset', 'keywp-filter'),
             'show_results_count' => 1,
             'cleanup_on_uninstall' => 0,
         ];
@@ -110,7 +110,7 @@ final class MigrationManager implements Registrable
             $filterItems[] = [
                 'id' => 'price_1',
                 'type' => 'price',
-                'label' => 'Price Range',
+                'label' => (string) __('Price Range', 'keywp-filter'),
                 'settings' => ['mode' => 'inputs'],
             ];
         }
@@ -119,7 +119,7 @@ final class MigrationManager implements Registrable
             $filterItems[] = [
                 'id' => 'tax_1',
                 'type' => 'taxonomy',
-                'label' => 'Categories',
+                'label' => (string) __('Categories', 'keywp-filter'),
                 'settings' => [
                     'taxonomy' => 'product_cat',
                     'ui' => 'dropdown',
@@ -146,7 +146,7 @@ final class MigrationManager implements Registrable
         }
 
         $store->savePrimarySet([
-            'name' => isset($post->post_title) ? (string) $post->post_title : 'Default Filter Set',
+            'name' => isset($post->post_title) ? (string) $post->post_title : (string) __('Default Filter Set', 'keywp-filter'),
             'context_type' => (string) get_post_meta((int) $post->ID, '_kpf_context_type', true),
             'context_value' => (string) get_post_meta((int) $post->ID, '_kpf_context_value', true),
             'tax_relation' => 'AND',

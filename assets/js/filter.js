@@ -501,7 +501,8 @@
       }
     }
     updatePagination(paginationHtml, currentPage);
-    $form.find('.kpf-count').text('Results: ' + count);
+    var resultsPrefix = (typeof KeywpFilter !== 'undefined' && KeywpFilter.i18n && KeywpFilter.i18n.resultsPrefix) ? String(KeywpFilter.i18n.resultsPrefix) : 'Results:';
+    $form.find('.kpf-count').text(resultsPrefix + ' ' + count);
     reinitializeForm($form);
     restoreSearchFocus($form, focusState);
   }
